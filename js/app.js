@@ -49,7 +49,11 @@ function updateLastUpdated(timestamp) {
 }
 
 function updateTVL(tvlData) {
-    if (!tvlData) return;
+    if (tvlData == null) {
+        document.getElementById('tvl-total').textContent = 'Unavailable';
+        document.getElementById('tvl-breakdown').textContent = '';
+        return;
+    }
 
     document.getElementById('tvl-total').textContent = formatCurrency(tvlData.total);
 
