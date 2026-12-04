@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-11-27T01:20:02.258703Z",
-    "nav_per_share": 1.044923,
-    "vwap": 1.016159,
-    "premium_discount_pct": -2.7527
-  },
-  {
     "timestamp": "2026-11-27T02:20:01.450447Z",
     "nav_per_share": 1.044923,
     "vwap": 1.016159,
@@ -1003,6 +997,12 @@
   },
   {
     "timestamp": "2026-12-04T00:20:02.036206Z",
+    "nav_per_share": 1.045263,
+    "vwap": null,
+    "premium_discount_pct": null
+  },
+  {
+    "timestamp": "2026-12-04T01:20:02.045977Z",
     "nav_per_share": 1.045263,
     "vwap": null,
     "premium_discount_pct": null
